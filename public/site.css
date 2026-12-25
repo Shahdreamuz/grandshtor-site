@@ -105,3 +105,4 @@ footer{border-top:1px solid #E2DFDA;color:#655E57;font-size:14px}
 .pw>img{display:none}.pc{padding:10px 20px 24px}.pc h2{font-size:25px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ty{text-align:center;max-width:640px}.ty>svg{display:block;margin:0 auto 20px}.ty .sum{margin-top:18px;font-size:20px;font-weight:600}.ty .ct2{margin-top:28px}.ty .map{padding:18px 0 0}
