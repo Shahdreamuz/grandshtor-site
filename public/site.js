@@ -47,7 +47,7 @@
       btn.disabled = true; btn.textContent = C.sending; show('');
       const unknown = kind !== 'price';
       try {
-        const r = await fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phone: mask(tel.value), website: form.elements.website.value, kind, lang: C.lang, style: kind === 'pop' && step === 1 ? null : style, width: unknown ? null : w, utm }) });
+        const r = await fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phone: mask(tel.value), extra: form.elements.gs_extra.value, kind, lang: C.lang, style: kind === 'pop' && step === 1 ? null : style, width: unknown ? null : w, utm }) });
         if (!r.ok) throw new Error(r.status);
         sent = true;
         store.set('grandshtor-sum', kind === 'price' ? C.d_sum.replace('%s', C.names[style]).replace('%w', wT()).replace('%t', f(rates[style] * w)) : '');
