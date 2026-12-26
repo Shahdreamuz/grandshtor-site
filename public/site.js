@@ -51,6 +51,7 @@
         if (!r.ok) throw new Error(r.status);
         sent = true;
         store.set('grandshtor-sum', kind === 'price' ? C.d_sum.replace('%s', C.names[style]).replace('%w', wT()).replace('%t', f(rates[style] * w)) : '');
+        store.set('grandshtor-lead', kind);
         location.assign('/' + C.lang + '/rahmat');
         return;
       } catch { show(C.fail); }

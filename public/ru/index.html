@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Google Tag Manager + Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NDMTP3BH"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2F8F3ZKKL"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-S2F8F3ZKKL');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  var h = a.getAttribute('href');
+  if (h.indexOf('tel:') === 0) gtag('event', 'phone_click', {send_to: 'G-S2F8F3ZKKL'});
+  else if (h.indexOf('https://t.me/') === 0) gtag('event', 'telegram_click', {send_to: 'G-S2F8F3ZKKL'});
+});
+</script>
+<!-- Yandex.Metrika -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r)return}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115831125','ym');
+ym(115831125, 'init', {ssr:true, webvisor:true, clickmap:true, referrer:document.referrer, url:location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
 <title>Grandshtor — шторы на заказ в Ташкенте</title>
 <meta name="description" content="Салон штор Grandshtor в Ташкенте. Шторы в стиле хай-тек, неоклассика и классика по вашим размерам. Узнайте примерную цену за 3 шага.">
 <link rel="canonical" href="https://grandpardalar.uz/ru">
@@ -19,6 +39,7 @@
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDMTP3BH" height="0" width="0" style="display:none;visibility:hidden"></iframe><img src="https://mc.yandex.ru/watch/115831125" style="position:absolute;left:-9999px" alt=""></noscript>
 <a class="skip" href="#hisob">Перейти к содержанию</a>
 <header><div class="wrap head">
 <a class="logo" href="/ru" aria-label="Grandshtor"><img src="/grandshtor-logo.svg" width="1500" height="546" alt="Grandshtor"></a>
@@ -57,7 +78,7 @@
 <div class="r"><h2 class="ap" tabindex="-1"></h2><div class="total"><span id="total"></span> сум</div><p class="hint"><span id="rateT"></span> сум × <span data-w>3</span> м. Точная цена зависит от выбранной ткани.</p>
 <form class="lead" data-kind="price" novalidate>
 <label for="tel1">Ваш номер телефона</label>
-<div class="row"><input id="tel1" class="tel" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " aria-describedby="tel1e"><button class="btn" type="submit">Узнать точную цену</button></div>
+<div class="row"><input id="tel1" class="tel ym-disable-keys" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " aria-describedby="tel1e"><button class="btn" type="submit">Узнать точную цену</button></div>
 <input class="hp" name="gs_extra" tabindex="-1" autocomplete="one-time-code" aria-hidden="true">
 <p class="err" id="tel1e" role="alert" hidden></p>
 <p class="note">Оставляя номер, вы соглашаетесь, чтобы мы с вами связались. <button type="button" class="link nosize">Не знаю размер, помогите</button></p>
@@ -80,7 +101,7 @@
 <h2 id="pt">Сложно выбрать? Дизайнер поможет</h2><p class="hint">Оставьте номер: вместе подберём шторы для вашей комнаты.</p>
 <form class="lead" data-kind="pop" novalidate>
 <label for="tel2">Ваш номер телефона</label>
-<div class="row"><input id="tel2" class="tel" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " aria-describedby="tel2e"><button class="btn" type="submit">Получить консультацию</button></div>
+<div class="row"><input id="tel2" class="tel ym-disable-keys" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " aria-describedby="tel2e"><button class="btn" type="submit">Получить консультацию</button></div>
 <input class="hp" name="gs_extra" tabindex="-1" autocomplete="one-time-code" aria-hidden="true">
 <p class="err" id="tel2e" role="alert" hidden></p>
 <p class="note">Оставляя номер, вы соглашаетесь, чтобы мы с вами связались.</p>
